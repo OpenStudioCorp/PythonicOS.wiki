@@ -124,4 +124,4 @@ time will display the time in 12 hour format while also giving the user the opti
 
 ```time! 24```
 
-time will also export 
+time will also export over the time2 socket
