@@ -45,3 +45,20 @@ socket.socketpair() isnt a great way of communication but it works for now as de
 when we where developing pythonicOS we had a few problems with the socket.socketpair() function as it wouldnt work on some systems.
 whe then tried to open a virtual serial port and use that to communicate between the scripts but that didnt work either.
 so we went back to using socket.socketpair() and it worked as when we origonaly called it, we left out some arguments and because of that it wouldnt work.
+
+noaw that we have fixed the problem with the socket.socketpair() function we can use it to communicate between the scripts.
+
+see the-PythonicOS-API.md for more information on how to use the API.
+
+the API is a simple way to communicate between the scripts and the main pythonicOS script.
+
+do note that the API is not a great way to communicate between the scripts and the main pythonicOS script as it is not very secure and it is not very fast.
+
+also that the pydata1 socket is used for reciving data from the main pythonicOS script and the pydata2 socket is used for sending data to the main pythonicOS script. please keep those in mind when using the API to make sure that you dont get confused and that you dont break the API and the Operating system.
+
+i hope that i can make the API better in the future and update the API to make it more secure and faster.
+aswell as the wiki to make it more clear on how to use the API and how to use the operating system.
+
+if you have any questions about the API or the operating system, please contact us using the issues tab on the github repository and the discord server linked at the bottom of the readme.md file.
+
+thank you for reading this wiki and i hope that you have a great day.
