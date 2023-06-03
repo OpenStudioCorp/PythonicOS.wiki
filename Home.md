@@ -63,6 +63,9 @@ git push origin feature/your-feature-name
 
 Open a pull request in the original PythonicOS repository, describing your changes and their purpose.
 
+please dont fork and push changes to the archived repos as they are no longer being used amd were created by mistake.
+
+
 ## How do I report a bug or request a feature?
 if you know python you can make it and submit it for review or you can submit a issue with your bug or feature request.
 

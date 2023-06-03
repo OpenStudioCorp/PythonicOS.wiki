@@ -1,5 +1,17 @@
 # PythonicOS's built in modules!
 
+hey! welcome to the documentation for PythonicOS's built in modules! these modules are very useful for making programs in PythonicOS.
+
+unfortunatly the modules listed in this documentation besides PANNO! dont exist yet. but they will soon! i promise!
+
+later on in the development i will add the modules in this documentation to PythonicOS
+
+
+
+
+
+
+
 when you install PythonicOS, you get a few modules to start out with. These modules are:
 
 PANNO! (PythonicOS's advanced text editor)
@@ -110,7 +122,7 @@ random! will generate a random number. To open random!, type in the shell:
 
 and then press enter. random! will display some text to get you started. To generate a random number, type in the shell:
 
-```random!```
+```random! number```
 
 and then press enter. random! will display the random number. random! is very useful for generating random numbers. it sounded great to add.
 
@@ -124,4 +136,15 @@ time will display the time in 12 hour format while also giving the user the opti
 
 ```time! 24```
 
-time will also export over the time2 socket
+time will also export over the time2 socket to allow other programs to use the time. time! is very useful for keeping track of time in PythonicOS.
+
+time runs on a seperate thread to allow the user to use other programs while time is running.
+
+# os! (PythonicOS's os module)
+
+os! is The main module for PythonicOS. os! allows you to do many things in PythonicOS. To open os!, type in the shell:
+
+```start```
+
+and then press enter. the Operating system's gui will open. this includes a desktop, file system and a taskbar. os! is very useful for using PythonicOS.
+

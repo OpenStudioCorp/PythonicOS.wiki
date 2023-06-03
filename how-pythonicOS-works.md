@@ -2,7 +2,7 @@
 
 since pythonicOS is built ontop of C, python the linux kernel and the GRUB bootloader it is a little more complicated than just a python script.
 
-when you start PythonicOS it will start the bootloader which will start the kernel which will start the python script.
+when you start PythonicOS it will start the bootloader which will start the kernel which will start the python scripts.
 
 the python script will then start the GUI and the terminal.
 
