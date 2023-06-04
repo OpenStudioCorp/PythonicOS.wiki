@@ -6,7 +6,7 @@ unfortunatly the modules listed in this documentation besides PANNO! dont exist 
 
 later on in the development i will add the modules in this documentation to PythonicOS
 
-
+the first module to be added is Time!
 
 
 
@@ -34,25 +34,6 @@ and then press enter. PANNO! will open. To open a file, type in the shell:
 
 ```PANNO! open <filename>```
 
-the open <filename> function currently isnt working, so you can only open files that are already in the PythonicOS directory. To save a file, type in the shell:
-
-```PANNO! save <filename>```
-
-this is also not working, so you can only save files in the PythonicOS directory. To close PANNO!, type in the shell:
-
-```PANNO! close```
-
-and this aswell isnt working, To create a new file, type in the shell:
-
-```PANNO! new <filename>```
-
-this is also not working, so you can only create files in the PythonicOS directory. 
-
-i just want to add these here as they are already in the code.
-
-if you want to delete a file in panno! there isnt a way at the moment, but you can delete files in the PythonicOS directory by typing in the shell:
-
-```rm <filename>```
 
 # docu! (PythonicOS's documentation module)
 
