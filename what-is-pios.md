@@ -34,3 +34,13 @@ just use the pios command like this:
 ```
 pios example.pios
 ```
+
+the pios command only makes an example file for now.
+
+# how to use pios in c++
+
+just use the pios class like this:
+
+```cpp
+#include <iostream>
+#include "pios.h"
