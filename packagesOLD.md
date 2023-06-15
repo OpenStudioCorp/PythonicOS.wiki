@@ -1,5 +1,12 @@
 # welcome to the official documentation on how to make packages for PythonicOS!
 
+
+# please read the PytonPackageManager.md file as this is outdated and will be removed soon.
+
+
+
+
+
 ## what is a package?
 a package is a collection of files that can be installed on a PythonicOS system. packages can be installed from the PythonicOS package manager, `pyton`. packages can be installed from a local file, or from the official repository.
 
