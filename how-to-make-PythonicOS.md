@@ -21,7 +21,7 @@ if args.verbose:
 
 to make a module for PythonicOS just make a file with the name of the module and put it in the addons folder.
 
-what ever you do until version 0.0.5 DO NOT import the PythonicOS module in your module 
+what ever you do until version 0.1.5 DO NOT import the PythonicOS module in your module 
 
 it will break the system and load the desktop twice or more and will cause a crash.
 
@@ -31,5 +31,5 @@ once you have made your module you can make a pull request and one of our team m
 
 your program should be able to be loaded by a python script! because.....
 
-There will be a new program manager in version 0.0.5 that will be able to load python scripts and run them as if they were a seprate program.
+There will be a new program manager in version 0.0.6 that will be able to load python scripts and run them as if they were a seprate program.
 
